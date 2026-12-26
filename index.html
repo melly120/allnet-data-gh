@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ALLNET DATA GH | MTN, Telecel and AT data bundles</title>
-<meta name="description" content="Order MTN, Telecel and AT data bundles in Ghana with 5% off. Choose a package and order on WhatsApp.">
+<meta name="description" content="Order MTN, Telecel and AT data bundles in Ghana with 5% off. Choose a package and pay with Paystack or order on WhatsApp.">
 <meta name="theme-color" content="#17112E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 2h14l8 8v18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z' fill='%2317112E'/%3E%3Cpath d='M9 24v-5h3v5zm5.500 0V15h3v9zm5.500 0V11h3v13z' fill='%23FFCC00'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -169,7 +169,10 @@ label,.label{display:block;font-weight:700;margin:16px 0 6px}
 .summary dt{color:var(--muted)}
 .summary dd{font-weight:700;text-align:right;overflow-wrap:anywhere}
 .summary .total{border:0;font-size:1.2rem;padding-top:12px}
-#sendBtn{width:100%}
+#sendBtn,#payBtn{width:100%}
+#payBtn{margin-bottom:10px}
+#payBtn:disabled{opacity:.55}
+#receipt:not(:empty){background:#E4F6EC;border-radius:12px;padding:14px 16px;margin-bottom:12px;font-weight:600;overflow-wrap:anywhere}
 .note{font-size:.84rem;color:var(--muted);margin-top:10px;text-align:center}
 #toasts{position:fixed;z-index:90;top:calc(14px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(420px,100% - 28px);display:grid;gap:8px;pointer-events:none}
 .toast{background:#fff;border-left:7px solid var(--wa);border-radius:12px;padding:14px 16px;box-shadow:0 14px 34px -10px rgba(0,0,0,.4);animation:drop .35s}
@@ -240,7 +243,7 @@ label,.label{display:block;font-weight:700;margin:16px 0 6px}
   <div class="wrap hero-grid">
     <div>
       <h1>Data for every line you carry.</h1>
-      <p>MTN, Telecel and AT bundles with 5% off every package. Pick your size, check your total and order on WhatsApp.</p>
+      <p>MTN, Telecel and AT bundles with 5% off every package. Pick your size, check your total and pay with Paystack.</p>
       <div class="hero-actions">
         <a class="btn btn-ink" href="#packages">See packages</a>
         <a class="btn btn-line" href="#promo">View the 217GB promo</a>
@@ -305,8 +308,8 @@ label,.label{display:block;font-weight:700;margin:16px 0 6px}
     <div class="why">
       <div><h3>Three networks, one place</h3><p>Buy for your MTN, Telecel or AT line without moving between different sellers.</p></div>
       <div><h3>Prices you can see</h3><p>Every package shows the normal price and your discounted price before you order.</p></div>
-      <div><h3>No account needed</h3><p>Choose a package, enter the number to receive data and send your order.</p></div>
-      <div><h3>Chat with us directly</h3><p>Your order arrives on WhatsApp, where you can ask questions before you pay.</p></div>
+      <div><h3>No account needed</h3><p>Choose a package, enter the number to receive data and pay.</p></div>
+      <div><h3>Chat with us directly</h3><p>Message us on WhatsApp with any question before or after you pay.</p></div>
     </div>
   </div>
 </section>
@@ -318,8 +321,8 @@ label,.label{display:block;font-weight:700;margin:16px 0 6px}
     <ol class="steps">
       <li><b>Choose a package</b>Pick your network and data size.</li>
       <li><b>Enter the number</b>Type the phone number that should receive the data.</li>
-      <li><b>Send on WhatsApp</b>Check the summary, then press send in WhatsApp.</li>
-      <li><b>Confirm with us</b>We reply with payment details and confirm your order.</li>
+      <li><b>Pay with Paystack</b>Check the summary, then pay by Mobile Money or card.</li>
+      <li><b>Send your reference</b>Send it to us on WhatsApp and we confirm your order.</li>
     </ol>
   </div>
 </section>
@@ -347,12 +350,12 @@ label,.label{display:block;font-weight:700;margin:16px 0 6px}
           <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 1h15l9 9v19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff"/><path d="M9 25v-6h4v6z" fill="#E0A800"/><path d="M15 25V15h4v10z" fill="#D7101F"/><path d="M21 25V11h4v14z" fill="#0A55C9"/></svg>
           <span>ALLNET DATA GH<small>Ghana</small></span>
         </a>
-        <p style="margin-top:14px;max-width:36ch">Data bundles for MTN, Telecel and AT, ordered on WhatsApp.</p>
+        <p style="margin-top:14px;max-width:36ch">Data bundles for MTN, Telecel and AT, paid with Paystack.</p>
       </div>
       <div><h3>Explore</h3><ul><li><a href="#promo">Special promo</a></li><li><a href="#packages">Data packages</a></li><li><a href="#why">Why choose us</a></li></ul></div>
       <div><h3>Support</h3><ul><li><a href="#" data-wa>WhatsApp us</a></li><li><a href="#" data-order>Place an order</a></li></ul></div>
     </div>
-    <p class="legal">© <span id="year"></span> ALLNET DATA GH. We are an independent data seller. MTN, Telecel and AT names belong to their owners. An order is not paid or confirmed until we confirm it with you.</p>
+    <p class="legal">© <span id="year"></span> ALLNET DATA GH. We are an independent data seller. MTN, Telecel and AT names belong to their owners. An order is not confirmed until we confirm it with you.</p>
   </div>
 </footer>
 
@@ -379,15 +382,21 @@ label,.label{display:block;font-weight:700;margin:16px 0 6px}
       <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="024 123 4567" maxlength="17">
       <p class="error" id="phoneError" role="alert"></p>
       <p class="hint" id="phoneHint"></p>
+      <label for="email">Your email (for your payment receipt)</label>
+      <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com">
+      <p class="error" id="emailError" role="alert"></p>
       <div class="summary" id="summary" aria-live="polite"></div>
+      <div id="receipt" role="status"></div>
+      <button type="button" class="btn btn-ink" id="payBtn">Pay with Paystack</button>
       <a class="btn btn-wa" id="sendBtn" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
-      <p class="note">This sends your order to us as a message. No money is taken on this website.</p>
+      <p class="note">Pay securely with Paystack, or send your order on WhatsApp first. Data is sent after we confirm your payment.</p>
     </form>
   </div>
 </div>
 
 <div id="toasts" role="status" aria-live="polite"></div>
 
+<script src="https://js.paystack.co/v2/inline.js"></script>
 <script>
 /* ============================================================
    EDIT YOUR BUSINESS SETTINGS HERE
@@ -396,6 +405,10 @@ const CONFIG = {
   // Your WhatsApp number: country code 233, then your number WITHOUT the first 0.
   // Example: 024 123 4567 becomes "233241234567"
   whatsapp: "233XXXXXXXXX",
+
+  // Your Paystack PUBLIC key (starts with pk_test_ or pk_live_).
+  // NEVER put a secret key (sk_...) in this file.
+  paystackKey: "pk_test_XXXXXXXX",
 
   // Discount on normal packages (5 means 5%)
   discount: 5,
@@ -513,6 +526,7 @@ function update(){
     "Hello ALLNET DATA GH, I would like to order:\n\nNetwork: " + order.net +
     "\nPackage: " + item.name + "\nPhone number: " + phone +
     "\nTotal: " + money(item.price) + "\n\nPlease send me the payment details.") : "#";
+  showPaid();
 }
 function openOrder(net, pack){
   lastFocus = document.activeElement;
@@ -563,11 +577,62 @@ function submitCheck(e){
   } else if (!numberReady()){
     e.preventDefault(); notSet();
   } else {
-    toast("Order message ready", "Press send in WhatsApp to place it. It is not paid or confirmed yet.");
+    toast("Message ready", "Press send in WhatsApp. We will confirm your order.");
   }
 }
 $("#sendBtn").addEventListener("click", submitCheck);
-$("#form").addEventListener("submit", e => { e.preventDefault(); $("#sendBtn").click(); });
+$("#form").addEventListener("submit", e => { e.preventDefault(); $("#payBtn").click(); });
+
+/* ----- Paystack payment ----- */
+const keyReady = () => /^pk_(test|live)_[a-z0-9]{20,}$/i.test(CONFIG.paystackKey);
+let paidOrder = "", paidText = "", paidRef = "";   // remembers the order already paid for
+const orderId = () => [order.net, order.pack, cleanPhone()].join("|");
+function showPaid(){
+  const paid = paidOrder === orderId();
+  $("#payBtn").disabled = paid;
+  $("#payBtn").textContent = paid ? "Paid" : "Pay " + money(chosen().price) + " with Paystack";
+  $("#receipt").textContent = paid ? "Payment received. Reference: " + paidRef + ". Now tap the green button to send it to us." : "";
+  $("#sendBtn").textContent = paid ? "Send payment reference on WhatsApp" : "Order on WhatsApp";
+  if (paid && numberReady()) $("#sendBtn").href = waLink(paidText);
+}
+function pay(){
+  update();
+  const phone = cleanPhone(), email = $("#email").value.trim(), item = chosen();
+  $("#emailError").textContent = "";
+  if (!phone){
+    $("#phoneError").textContent = "Enter a valid 10-digit Ghana number, for example 024 123 4567.";
+    return $("#phone").focus();
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    $("#emailError").textContent = "Enter your email address.";
+    return $("#email").focus();
+  }
+  if (!keyReady()) return toast("Payment not set up yet", "The website owner needs to add the Paystack key.", true);
+  if (typeof PaystackPop === "undefined") return toast("Payment did not load", "Check your internet and refresh the page.", true);
+  const id = orderId(), net = order.net;
+  new PaystackPop().newTransaction({
+    key: CONFIG.paystackKey,
+    email: email,
+    amount: Math.round(item.price * 100),   // Paystack counts in pesewas
+    currency: "GHS",
+    metadata: { custom_fields: [
+      { display_name:"Network", variable_name:"network", value:net },
+      { display_name:"Package", variable_name:"package", value:item.name },
+      { display_name:"Data number", variable_name:"data_number", value:phone }
+    ]},
+    onSuccess: t => {
+      paidOrder = id; paidRef = t.reference;
+      paidText = "Hello ALLNET DATA GH, I have paid with Paystack.\n\nNetwork: " + net + "\nPackage: " + item.name +
+        "\nPhone number: " + phone + "\nAmount: " + money(item.price) + "\nReference: " + t.reference;
+      update();
+      toast("Payment received", "Reference: " + t.reference);
+    },
+    onCancel: () => toast("Payment cancelled", "You have not completed this payment.", true),
+    onError: () => toast("Payment could not start", "Please try again.", true)
+  });
+}
+$("#payBtn").addEventListener("click", pay);
+$("#email").addEventListener("input", () => $("#emailError").textContent = "");
 
 /* ----- Support links ----- */
 $$("[data-wa]").forEach(a => {
